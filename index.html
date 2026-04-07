@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Help Roçadeiras</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(180deg, #000, #111);
+        color: #fff;
+        text-align: center;
+        overflow-x: hidden;
+    }
+
+    .container {
+        padding: 20px;
+        animation: fadeIn 1.5s ease-in-out;
+    }
+
+    /* IMAGEM TOPO */
+    .logo {
+        width: 90%;
+        max-width: 350px;
+        margin: 20px auto;
+        display: block;
+        animation: float 3s ease-in-out infinite;
+    }
+
+    h1 {
+        color: #ff7b00;
+        text-shadow: 0 0 15px #ff7b00;
+        margin-bottom: 5px;
+    }
+
+    p {
+        color: #ccc;
+        margin-bottom: 30px;
+    }
+
+    /* CARDS */
+    .card {
+        background: rgba(17,17,17,0.9);
+        border: 2px solid #ff7b00;
+        border-radius: 20px;
+        padding: 20px;
+        margin: 20px;
+        box-shadow: 0 0 20px #ff7b00;
+        transition: 0.4s;
+        animation: slideUp 1s ease forwards;
+    }
+
+    .card:hover {
+        transform: scale(1.05);
+        box-shadow: 0 0 30px #ff7b00;
+    }
+
+    .price {
+        font-size: 22px;
+        color: #ffcc00;
+        margin: 10px 0;
+    }
+
+    /* BOTÃO */
+    .btn {
+        display: inline-block;
+        margin-top: 10px;
+        padding: 14px 22px;
+        background: #25D366;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 30px;
+        font-weight: bold;
+        transition: 0.3s;
+        box-shadow: 0 0 15px #25D366;
+        animation: pulse 2s infinite;
+    }
+
+    .btn:hover {
+        transform: scale(1.1);
+        background: #1ebe5d;
+        box-shadow: 0 0 25px #25D366;
+    }
+
+    .footer {
+        margin-top: 30px;
+        font-size: 14px;
+        color: #888;
+    }
+
+    /* ANIMAÇÕES */
+    @keyframes fadeIn {
+        from {opacity: 0;}
+        to {opacity: 1;}
+    }
+
+    @keyframes slideUp {
+        from {
+            transform: translateY(50px);
+            opacity: 0;
+        }
+        to {
+            transform: translateY(0);
+            opacity: 1;
+        }
+    }
+
+    @keyframes pulse {
+        0% {box-shadow: 0 0 10px #25D366;}
+        50% {box-shadow: 0 0 25px #25D366;}
+        100% {box-shadow: 0 0 10px #25D366;}
+    }
+
+    @keyframes float {
+        0% {transform: translateY(0);}
+        50% {transform: translateY(-10px);}
+        100% {transform: translateY(0);}
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- SUA IMAGEM -->
+    <img src="SUA-IMAGEM-AQUI.png" class="logo">
+
+    <h1>HELP ROÇADEIRAS</h1>
+    <p>Fale direto conosco pelo WhatsApp</p>
+
+    <!-- IPTV -->
+    <div class="card">
+        <h2>📺 Serviço IPTV</h2>
+        <div class="price">R$ 40,00</div>
+        <a class="btn" href="https://wa.me/5521996479878?text=Olá,%20quero%20contratar%20o%20IPTV" target="_blank">
+            Chamar no WhatsApp
+        </a>
+    </div>
+
+    <!-- VPN -->
+    <div class="card">
+        <h2>🌐 Serviço VPN</h2>
+        <div class="price">R$ 25,00</div>
+        <a class="btn" href="https://wa.me/5521996479878?text=Olá,%20quero%20contratar%20o%20VPN" target="_blank">
+            Chamar no WhatsApp
+        </a>
+    </div>
+
+    <!-- ROÇADEIRA -->
+    <div class="card">
+        <h2>🌿 Limpeza de Terreno</h2>
+        <div class="price">R$ 150 a R$ 300</div>
+        <a class="btn" href="https://wa.me/5521996479878?text=Olá,%20quero%20contratar%20o%20serviço%20de%20roçadeira" target="_blank">
+            Chamar no WhatsApp
+        </a>
+    </div>
+
+    <div class="footer">
+        📞 (21) 99647-9878
+    </div>
+
+</div>
+
+</body>
+</html>
